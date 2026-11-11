@@ -2,6 +2,10 @@
 
 Read `README.md`, `HANDOFF.md` and `research/sources.md` before work. Target is the owner's Askey RTV9015VW. Goal is a genuine OS shell and native execution, not a custom web UI.
 
+## Telephony ownership
+
+PBX deployment, voice/menu generation and the host command worker belong to sibling `/home/zacmero/projects/mero-telephony`. Read its `HANDOFF.md` and work there for telephony product changes. Keep Askey router provisioning, administrator credentials, firmware/native work and raw device evidence here. `tools/prepare_voice_trial.py` defaults to the sibling product SIP account and accepts `--pbx-account` for an explicit private source.
+
 ## Practical workflow
 
 - Current owner workstation is a Linux Mint laptop. Do not assume Arch package commands, RTK installation, interface names, old SSH routes or the MitraStar's IP/MAC.

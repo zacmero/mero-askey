@@ -1,5 +1,7 @@
 # ASKEY-VOICE-001 — Private telephone lab baseline
 
+**Repository split — 2026-11-10:** This is retained Askey experiment/design history. Active PBX, menu, prompts and host commands moved to [mero-telephony](https://github.com/zacmero/mero-telephony); use its [current handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md) and [operations](https://github.com/zacmero/mero-telephony/blob/main/docs/telephony-operations.md). Commands below retain their original experiment context. Router provisioning stays here.
+
 Date: 2026-11-04, UTC−03:00. Target: owner's Askey RTV9015VW, `BR_SO_RTK_V6.1.8t`.
 
 ## Owner report

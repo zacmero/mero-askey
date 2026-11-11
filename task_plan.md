@@ -76,3 +76,22 @@ Completed final link/hash/secret/whitespace checks and parser self-check. Verifi
 ## Future research, not discarded
 
 See research/open-research-leads.md. Genuine OS shell and own native program execution remain unachieved. Exact CPU/clock/physical RAM, safe native loader/ABI/cache/ownership and demonstrated restoration remain unresolved. A future experiment needs its concrete question and existing operation-specific authorization; do not infer permissions or safe addresses from names.
+
+
+## Product split — 2026-11-10
+
+Goal: create private zacmero/mero-telephony, clone beside this repository, move PBX/voice/host-command ownership and active runtime paths, document Askey line setup, and deliver a ready-to-use agent handoff. Keep router provisioning and raw device evidence here.
+
+1. Inspect dependencies and live state; record rollback — in progress.
+2. Create/clone GitHub repository and migrate tracked product sources/docs — pending.
+3. Migrate private runtime data and retarget the working services — pending.
+4. Verify isolated PBX, worker, live registration and secret hygiene — pending.
+5. Publish both milestones and agent handoff — pending.
+
+Rollback: preserve old private data, current container state and unit before cutover. On failure, stop the migrated deployment, restore the old compose deployment and worker unit from the saved checkpoint. Never change the Askey SIP identity/password or router settings for this migration.
+
+Migration tooling note: apply_patch rejected a combined delete/add of the same README path before applying any patch. Reapplied the independent patch and wrote the replacement document directly.
+
+Product split phases 1–4 complete. New runtime and source ownership verified, with existing contact/desktop preconditions recorded. Phase 5 publishing is in progress.
+
+Publication note: initial Askey push rejected (remote advanced by two documentation commits); fetched and preserving their context during rebase, never force-pushing.

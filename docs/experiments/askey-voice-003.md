@@ -1,5 +1,7 @@
 # ASKEY-VOICE-003 — Cursor-independent Bravia cinema commands
 
+**Repository split — 2026-11-10:** This is retained Askey experiment/design history. Active PBX, menu, prompts and host commands moved to [mero-telephony](https://github.com/zacmero/mero-telephony); use its [current handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md) and [operations](https://github.com/zacmero/mero-telephony/blob/main/docs/telephony-operations.md). Commands below retain their original experiment context. Router provisioning stays here.
+
 Date: 2026-11-04, UTC−03:00. Owner requested phone-triggered cinema on the fourth Sony Bravia output, independently of cursor location, with future commands collected in `command_phone.py`.
 
 ## Implementation and evidence

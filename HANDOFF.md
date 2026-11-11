@@ -1,5 +1,7 @@
 # Askey handoff — next target for genuine shell access
 
+**Telephony moved:** Ongoing PBX, voice/menu and phone-command work lives in [mero-telephony](https://github.com/zacmero/mero-telephony), local `/home/zacmero/projects/mero-telephony`. Start with its [agent handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md). Askey device provisioning and native firmware research remain here.
+
 **Start with [NEXT_AGENT.md](NEXT_AGENT.md)** for the concise current implementation handoff. The material below retains historical experiment details.
 
 Prepared **2026-10-26, America/Sao_Paulo**. Target: Zac's **Askey RTV9015VW** Vivo router. Repository: `zacmero/mero-askey`, branch `main`.

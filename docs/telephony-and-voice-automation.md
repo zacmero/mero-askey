@@ -1,5 +1,7 @@
 # Telephony, Voice AI & Home Lab Automation Guide
 
+**Repository split — 2026-11-10:** This is retained Askey experiment/design history. Active PBX, menu, prompts and host commands moved to [mero-telephony](https://github.com/zacmero/mero-telephony); use its [current handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md) and [operations](https://github.com/zacmero/mero-telephony/blob/main/docs/telephony-operations.md). Commands below retain their original experiment context. Router provisioning stays here.
+
 **Current implementation:** See the [dial-code lab](telephony-dial-code-lab.md) and [ASKEY-VOICE-001](experiments/askey-voice-001.md). The Askey is registered to the private PBX as extension `10`. The owner confirmed incoming ringing, hello-world playback and hearing a six-second microphone recording played back. DTMF menus, voice-agent bridges and network-command actions remain next steps. Older examples below describe proposed capabilities unless the dated experiment verifies them.
 
 > **Scope:** The architecture below includes future proposals. Working registration and bidirectional audio are now documented above; exact FXS voltages, rotary-dial support and AI integration remain unverified. The available handset is the **Motorola MOTO700 cordless DECT 6.0**. Its electronic pulse mode does not validate a mechanical rotary phone.

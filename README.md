@@ -1,5 +1,7 @@
 # Mero Askey — RTV9015VW
 
+**Telephony moved:** Ongoing PBX, voice/menu and phone-command work lives in [mero-telephony](https://github.com/zacmero/mero-telephony), local `/home/zacmero/projects/mero-telephony`. Start with its [agent handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md). Askey device provisioning and native firmware research remain here.
+
 Investigation of the owner's Askey RTV9015VW. Goal: a genuine OS shell and a reproducible program of our own running natively. Vendor menus, browser JavaScript and a custom web UI do not satisfy that goal.
 
 ## Major Milestone — 2026-10-31: Genuine Native MIPS32 Execution Proven (ASKEY-NET-010)

@@ -1,5 +1,7 @@
 # Telephony pilot handoff — Motorola MOTO700 + Askey RTV9015VW
 
+**Repository split — 2026-11-10:** This is retained Askey experiment/design history. Active PBX, menu, prompts and host commands moved to [mero-telephony](https://github.com/zacmero/mero-telephony); use its [current handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md) and [operations](https://github.com/zacmero/mero-telephony/blob/main/docs/telephony-operations.md). Commands below retain their original experiment context. Router provisioning stays here.
+
 **Recorded:** 2026-11-04 (America/Sao_Paulo)  
 **Status, updated 2026-11-04:** The private PBX is running and the Askey phone line is registered as extension **10**. The owner confirmed **dial tone, incoming ringing, hello-world playback, and hearing their own six-second microphone recording played back**. This proves a private call with audio in both directions. Telephone-originated echo, DTMF menus, voice-agent links and network-command actions remain separate next tests. See [ASKEY-VOICE-001](experiments/askey-voice-001.md).
 

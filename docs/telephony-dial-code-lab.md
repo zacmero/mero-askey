@@ -1,5 +1,7 @@
 # Private telephone interface and dial-code automation
 
+**Repository split — 2026-11-10:** This is retained Askey experiment/design history. Active PBX, menu, prompts and host commands moved to [mero-telephony](https://github.com/zacmero/mero-telephony); use its [current handoff](https://github.com/zacmero/mero-telephony/blob/main/HANDOFF.md) and [operations](https://github.com/zacmero/mero-telephony/blob/main/docs/telephony-operations.md). Commands below retain their original experiment context. Router provisioning stays here.
+
 Recorded 2026-11-04. Owner-requested direction: use the existing MOTO700 and Askey for local calls, voice-agent links, and keypad commands that trigger chosen actions elsewhere in the home lab.
 
 ## Current baseline

@@ -243,3 +243,12 @@ Owner requested a direct incoming call and confirmed ringing plus hello-world pl
 - Authored comprehensive hardware and signal analysis of the physical RJ11 Phone (FXS) port vs DSL WAN vs RJ45 Ethernet, including SLIC -48V DC battery feed, 70–90V AC ring generation, Realtek `rtk_voip` DSP engine, DTMF detection, and home lab uses (Asterisk PBX extension, DTMF IVR control, audible ringer, intercom).
 - Updated documentation: [`docs/experiments/askey-net-011.md`](docs/experiments/askey-net-011.md), [`docs/hardware-specs-and-baremetal.md`](docs/hardware-specs-and-baremetal.md#6-the-telephone-connection-rj11-fxs-vs-rj11-dsl-wan-vs-rj45-ethernet), and [`docs/guide-next-implementations.md`](docs/guide-next-implementations.md).
 
+
+
+## 2026-11-10 — Telephony product split
+
+Recovered the interrupted turn. No migration mutations had completed. Checked clean source tree, absent destination, live container mounts/network/restart and host worker unit. Preparing a separate private repository and a controlled runtime cutover with preserved credentials and rollback.
+
+Runtime cutover completed. Local rollback image and absolute-path old Compose/unit saved before recreation. Live config/sound mounts, project/network, image version, worker path and 8 prompt hashes verified. Authenticated cinema-status test failed at its desktop-action precondition because no Hyprland session is running, reproduced with the old implementation. Record this as an environment limitation; do not claim a new handset/audio/desktop action test.
+
+Initial product milestone c010449 pushed to private origin/main. The Askey push was rejected because origin/main had two newer documentation commits (c8427ff and b3cba45). Fetched them; preserved accessory/caller-ID notes and the external-only Motorola boundary in Mero Telephony, keeping the DSL additions in Askey. Integrating via rebase without overwriting remote work.

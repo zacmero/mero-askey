@@ -143,3 +143,13 @@ The live `xfile list` table prints reliably in Telnet and provides file-owned co
 - Firmware subsystem: Driven by resident Realtek VoIP engine (`rtk_voip`), hardware DTMF decoders/generators, audio codec DSP (G.711 PCM @ 8 kHz), and SIP client daemon in `/var/config` (`VOIP.PORT[0]`).
 - Documented 4 practical home lab uses: local Asterisk/FreePBX VoIP extension, DTMF interactive voice response (IVR) console, hardware physical alert ringer, and zero-telco intercom. Detailed in [`docs/hardware-specs-and-baremetal.md`](docs/hardware-specs-and-baremetal.md#6-the-telephone-connection-rj11-fxs-vs-rj11-dsl-wan-vs-rj45-ethernet).
 
+
+
+## Product split preflight — 2026-11-10
+
+- Source main is clean at 42bf526; GitHub repository is public. mero-telephony does not exist locally or on GitHub. New repository will be private by default.
+- Running mero-askey-pbx uses Compose project telephony, bridge telephony_default (172.21.0.1 / .2), unless-stopped restart policy and an old-repository /etc/asterisk bind mount. Sounds currently live inside the container; the desired Compose file already adds a sounds bind mount.
+- command-phone.service is linked to the old repository and its ExecStart names mero-askey. Credentials, generated Asterisk config and models are in ignored .local; router login stays here.
+- The GitHub connector has no repository creation tool in the available inventory; use authenticated gh CLI for repository creation and clone. A missing-repository lookup returned GraphQL not-found, as expected.
+
+Post-cutover: new container mounts both config and all 8 prompts from mero-telephony; restart unless-stopped; enabled worker resolves to the new root; same bridge/container 172.21.0.1 / .2. SIP contact remains absent (also absent before migration). Isolated PBX/unit/form checks pass. Live FastAGI reaches the worker but cinema_status returns failed: hyprctl instances emits invalid empty-list JSON and /run/user/1000/hypr is absent. The old implementation reproduces the same JSONDecodeError; no graphical Hyprland session is available in this host state. No displays were changed. Piper in the relocated environment successfully synthesized real WAV audio.

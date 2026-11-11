@@ -45,6 +45,9 @@ class VoiceForm(HTMLParser):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('audit_dir', type=Path)
+    parser.add_argument('--pbx-account', type=Path,
+                        default=Path(__file__).resolve().parents[2] / 'mero-telephony/.local/telephony-pbx/account.json',
+                        help='Private SIP account owned by the sibling mero-telephony repository')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     audit = args.audit_dir.resolve()
@@ -58,7 +61,7 @@ def main():
     form.feed((audit / 'voip_basic.htm').read_text())
     if form.action != 'form2VoipBasic.cgi' or form.fields.get('voipinterface') != 'any':
         raise ValueError('Native form differs from the inspected baseline')
-    account = json.loads((root / '.local/telephony-pbx/account.json').read_text())
+    account = json.loads(args.pbx_account.read_text())
     before = dict(form.fields)
     changes = {'voipinterface': 'br0', 'sip0_enable': 'on',
                'sip0_number': account['extension'], 'sip0_login_id': account['extension'],
