@@ -95,3 +95,5 @@ Migration tooling note: apply_patch rejected a combined delete/add of the same R
 Product split phases 1–4 complete. New runtime and source ownership verified, with existing contact/desktop preconditions recorded. Phase 5 publishing is in progress.
 
 Publication note: initial Askey push rejected (remote advanced by two documentation commits); fetched and preserving their context during rebase, never force-pushing.
+
+Product split final status — complete: private zacmero/mero-telephony created/cloned, product source/private runtime moved and live services retargeted, Askey line setup documented, agent handoff published. Product commits c010449 and 0a438bb are pushed; Askey extraction 28679c5 is pushed atop the two preserved remote documentation commits. Remaining no-contact/no-Hyprland environment checks are documented in the new handoff and are not unfinished migration deliverables. Continue telephony work in the new project.
